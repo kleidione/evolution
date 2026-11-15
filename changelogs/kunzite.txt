@@ -2,9 +2,9 @@ This is Android 17 QPR0 with the November 2026 security patches.
 
 Device changes:
 
-- Synced with the latest upstream source repository
-- Added Duck RKP
-- Solved denial mi thermal
-- Dropped MiuiCamera
+- Synced with the latest source updates
+- Improved the Dolby Atmos experience
+- Fixed the green line issue in photos taken with MiuiCamera
+- Improvements related to Bluetooth services
 
 Enjoy the new update!
